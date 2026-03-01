@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Data
+data/
+*.csv
+
+# Model weights
+Model/
+*.pth
+
+# Notebooks
+notebook/
+.ipynb_checkpoints/
+
+# Virtual env
+venv/
+.venv/
+ml_env/
+
+# OS
+.DS_Store
+Thumbs.db
